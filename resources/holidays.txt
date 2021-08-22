@@ -1,0 +1,62 @@
+canvas 0 0 400 400
+shape background rectangle
+shape tree1 rectangle
+shape tree2 rectangle
+shape tree3 rectangle
+shape tree4 rectangle
+shape tree5 rectangle
+shape tree6 rectangle
+shape light1 ellipse
+shape light2 ellipse
+shape light3 ellipse
+shape light4 ellipse
+shape light5 ellipse
+shape light6 ellipse
+shape light7 ellipse
+shape light8 ellipse
+shape light9 ellipse
+
+shape present1 rectangle
+shape present2 rectangle
+shape bow1 ellipse
+shape bow2 ellipse
+
+shape star ellipse
+
+motion background 1 0 0 800 800 255 255 255 100 0 0 800 800 255 255 255
+
+
+motion tree1 1 150 400 200 100 23 158 54     50 150 300 200 100 23 158 54
+motion tree2 1 170 400 160 80 23 158 54      50 170 220 160 80 23 158 54
+motion tree3 1 190 400 120 60 23 158 54    50 190 160 120 60 23 158 54
+motion tree4 1 210 400 80 40 23 158 54    50 210 120 80 40 23 158 54
+motion tree5 1 220 400 60 30 23 158 54    50  220 90 60 30 23 158 54
+motion tree6 1 240 400 20  25  23 158 54   50 240 70 20  25  23 158 54
+
+motion tree1 50 150 300 200 100 23 158 54     100 150 300 200 100 23 158 54
+motion tree2 50 170 220 160 80 23 158 54      100 170 220 160 80 23 158 54
+motion tree3 50 190 160 120 60 23 158 54    100 190 160 120 60 23 158 54
+motion tree4 50 210 120 80 40 23 158 54    100 210 120 80 40 23 158 54
+motion tree5 50 220 90 60 30 23 158 54    100  220 90 60 30 23 158 54
+motion tree6 50 240 70 20  25  23 158 54   100 240 70 20  25  23 158 54
+
+motion light1  50 210 320 5 5 255 255 51  100 210 320 5 5 255 255 255
+motion light2  51 250 360 5 5 255 255 0  100 250 360 5 5 255 255 51
+motion light3  55 200 200 5 5 255 255 51  100 200 200 5 5 255 255 255
+motion light4  52 270 100 5 5 255 255 51  100 270 100 5 5 255 255 255
+motion light5  53 325 350 5 5 255 255 0  100 325 350 5 5 255 255 51
+motion light6  56 264 310 5 5 255 255 0  100 264 310 5 5 255 255 51
+motion light7  57 300 250 5 5 255 255 51  100 300 250 5 5 255 255 255
+motion light8  58 225 240 5 5 255 255 0  100 225 240  5 5 255 255 51
+motion light9  59 260 160 5 5 255 255 51  100 260 160  5 5 255 255 255
+
+motion star  50 234 0 30 30 255 255 51  75 234 45 30 30 255 255 51
+motion star  75 234 45 30 30 255 255 51  100 234 45 30 30 255 255 255
+
+motion present1 1 95 400 50 50 255 51 51    80 95 350 50 50 255 51 51
+motion present2 1 25 400 60 30 255 153 51     80 25 370 60 30 255 153 51
+motion present1 80 95 350 50 50 255 51 51   100 95 350 50 50 255 51 51
+motion present2 80 25 370 60 30 255 153 51     100 25 370 60 30 255 153 51
+
+motion bow1 80 115 348 10 10 0 0 0   100 115 348 10 10 0 0 0
+motion bow2 80 50 368 10 10 0 0 0   100 50 368 10 10 0 0 0
